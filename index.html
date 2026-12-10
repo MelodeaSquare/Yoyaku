@@ -1027,7 +1027,7 @@ if (step === 4) {
         endTime: endHHMM,
         datetime: `${document.getElementById('bookingDate').value} ${startHHMM}〜${endHHMM}`,
         name: document.getElementById('userName').value,
-	age: document.getElementById('userAge').value, // ← これを追加
+	age: document.getElementById('userAge').value.trim(),
         furigana: document.getElementById('userFurigana').value,
         email: document.getElementById('userEmail').value,
         contactPref: document.getElementById('contactPref').value,
