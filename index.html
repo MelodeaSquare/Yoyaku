@@ -472,13 +472,15 @@
             <label for="userName">お名前 <span style="color:red;">*</span></label>
             <input type="text" id="userName" placeholder="山田 太郎" required>
           </div>
+          <!-- ▼ ここから追加 ▼ -->
+          <div class="form-group">
+            <label for="userAge">年齢 <span style="color:red;">*</span></label>
+            <input type="number" id="userAge" min="0" max="120" placeholder="例：10" required>
+          </div>
+          <!-- ▲ ここまで追加 ▲ -->
           <div class="form-group">
             <label for="userFurigana">ふりがな <span style="color:red;">*</span></label>
             <input type="text" id="userFurigana" placeholder="やまだ たろう" required>
-          </div>
-          <div class="form-group">
-            <label for="userEmail">メールアドレス <span style="color:red;">*</span></label>
-            <input type="email" id="userEmail" placeholder="example@email.com" required>
           </div>
 <div class="form-group">
   <label for="contactPref">ご希望の連絡方法 <span style="color:red;">*</span></label>
@@ -547,6 +549,12 @@
               <td id="summaryFurigana">-</td>
             </tr>
             <tr>
+	    <!-- ▼ ここから追加 ▼ -->
+            <tr>
+              <th>年齢</th>
+              <td id="summaryAge">-</td>
+            </tr>
+            <!-- ▲ ここまで追加 ▲ -->
               <th>メールアドレス</th>
               <td id="summaryEmail">-</td>
             </tr>
@@ -948,13 +956,14 @@ if (conflict) {
 
       }
 
-      if (step === 4) {
+if (step === 4) {
         const name = document.getElementById('userName').value.trim();
         const furigana = document.getElementById('userFurigana').value.trim();
+        const age = document.getElementById('userAge').value.trim(); // ← ここに追加
         const email = document.getElementById('userEmail').value.trim();
 
-        if (!name || !furigana || !email) {
-          alert("お名前、ふりがな、メールアドレスをすべて入力してください。");
+        if (!name || !furigana || !age || !email) { // ← 必須にするなら !age を追加
+          alert("お名前、ふりがな、年齢、メールアドレスをすべて入力してください。");
           return;
         }
 
@@ -972,6 +981,7 @@ if (conflict) {
         document.getElementById('summaryDuration').innerText = `${selectedDuration}分`;
         document.getElementById('summaryDatetime').innerText = `${document.getElementById('bookingDate').value} ${startHHMM}〜${endHHMM}`;
         document.getElementById('summaryName').innerText = name;
+	document.getElementById('summaryAge').innerText = `${age}歳`; // ← これを追加
         document.getElementById('summaryFurigana').innerText = furigana;
         document.getElementById('summaryEmail').innerText = email;
         document.getElementById('summaryContactPref').innerText = document.getElementById('contactPref').value;
@@ -1015,6 +1025,7 @@ if (conflict) {
         endTime: endHHMM,
         datetime: `${document.getElementById('bookingDate').value} ${startHHMM}〜${endHHMM}`,
         name: document.getElementById('userName').value,
+	age: document.getElementById('userAge').value, // ← これを追加
         furigana: document.getElementById('userFurigana').value,
         email: document.getElementById('userEmail').value,
         contactPref: document.getElementById('contactPref').value,
