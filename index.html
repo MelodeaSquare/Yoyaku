@@ -570,7 +570,112 @@
             </tr>
           </table>
 
-          <div id="submitError" class="error-msg" style="margin-bottom: 15px;"></div>
+          <!-- ▼ ここから追加：ご予約・ご利用に関する注意事項・同意チェック ▼ -->
+          <div style="margin: 20px 0; padding: 16px; background: #FAFAFA; border: 1px solid #DDD; border-radius: 10px;">
+            <div style="font-weight: 700; color: var(--teal-green); margin-bottom: 8px; font-size: 0.95rem;">
+              ご予約・ご利用に関する注意事項
+            </div>
+            <div style="max-height: 240px; overflow-y: auto; padding: 12px 14px; background: #FFFFFF; border: 1px solid #E0E0E0; border-radius: 8px; font-size: 0.84rem; line-height: 1.7; color: #333; margin-bottom: 14px;">
+              <p style="margin-bottom: 10px;">当教室をご利用いただく皆さまに、安心してサービスを受けていただくため、以下の内容をご確認ください。</p>
+
+              <p style="font-weight: 700; margin-top: 10px;">1．ご予約について</p>
+              <ul style="padding-left: 18px; margin-bottom: 8px;">
+                <li>ご予約は、ご希望日の2日前まで承っております。</li>
+                <li>前日および当日の通常予約は受け付けておりません。</li>
+                <li>ご予約は予約サイトよりお願いいたします。</li>
+                <li>ご予約後は、予約完了画面をご確認ください。</li>
+              </ul>
+
+              <p style="font-weight: 700; margin-top: 10px;">2．ご予約の変更・キャンセルについて</p>
+              <ul style="padding-left: 18px; margin-bottom: 8px;">
+                <li>ご都合が悪くなった場合は、公式LINEよりご連絡ください。</li>
+                <li>レッスン・相談開始時刻の24時間前までにご連絡いただいた場合は、講師のスケジュールに空きがあれば、時間変更や2日以内の日程への変更も承ります。</li>
+                <li>変更日時については、講師とお客様双方の都合を確認のうえ決定いたします。</li>
+                <li>当日キャンセルは、体調不良などの理由を問わず、振替対応の対象外となります。</li>
+                <li>当日キャンセル後に再度ご利用を希望される場合は、予約サイトより改めてご予約をお願いいたします。</li>
+              </ul>
+
+              <p style="font-weight: 700; margin-top: 10px;">3．遅刻・無断キャンセルについて</p>
+              <ul style="padding-left: 18px; margin-bottom: 8px;">
+                <li>遅刻される場合は、必ず事前に公式LINEよりご連絡ください。</li>
+                <li>ご予約時間を10分過ぎてもご来室がなく、ご連絡もない場合は、教室より公式LINEにて確認のご連絡をいたします。</li>
+                <li>確認のご連絡後にご返信がない場合は、無断キャンセルとして扱い、今後のご予約・サービスのご利用をお断りいたします。</li>
+                <li>無断キャンセルの場合、振替対応はいたしかねます。</li>
+                <li>遅刻された場合も、原則としてレッスン・相談の終了時刻は変更いたしません。</li>
+              </ul>
+
+              <p style="font-weight: 700; margin-top: 10px;">4．ご来室時間について</p>
+              <ul style="padding-left: 18px; margin-bottom: 8px;">
+                <li>他の生徒様のレッスンを行っている場合がございますので、ご予約時間に合わせてご来室いただきますようお願いいたします。</li>
+                <li>ご予約時間より早く到着された場合は、待合室でお待ちいただけます。</li>
+                <li>早く到着された場合でも、レッスン・相談の開始時間を早めることはできません。</li>
+                <li>前のレッスンの状況により、お待ちいただく場合がございますので、あらかじめご了承ください。</li>
+              </ul>
+
+              <p style="font-weight: 700; margin-top: 10px;">5．駐車場について</p>
+              <ul style="padding-left: 18px; margin-bottom: 8px;">
+                <li>お車でお越しの方は、教室横の駐車スペースをご利用ください。</li>
+                <li>駐車の際は、周囲の通行や近隣の方のご迷惑にならないよう、ご配慮をお願いいたします。</li>
+                <li>駐車場所についてご不明な点がございましたら、事前に公式LINEよりお問い合わせください。</li>
+              </ul>
+
+              <p style="font-weight: 700; margin-top: 10px;">6．体調不良について</p>
+              <ul style="padding-left: 18px; margin-bottom: 8px;">
+                <li>発熱や感染症が疑われる症状がある場合は、ご来室をお控えください。</li>
+                <li>ご来室が難しい場合は、必ず公式LINEよりご連絡ください。</li>
+                <li>キャンセル・日程変更については、上記「2．ご予約の変更・キャンセルについて」の規定に準じます。</li>
+              </ul>
+
+              <p style="font-weight: 700; margin-top: 10px;">7．ご連絡・お問い合わせについて</p>
+              <ul style="padding-left: 18px; margin-bottom: 8px;">
+                <li>ご予約に関するお問い合わせやご連絡は、公式LINEにてお願いいたします。</li>
+                <li>講師個人の電話番号や個人的な連絡先のご案内は行っておりません。</li>
+                <li>ご連絡への返信にはお時間をいただく場合がございます。</li>
+              </ul>
+
+              <p style="font-weight: 700; margin-top: 10px;">8．付き添い・同伴について</p>
+              <ul style="padding-left: 18px; margin-bottom: 8px;">
+                <li>ご予約された方以外の方が同伴される場合は、事前に公式LINEよりご相談ください。</li>
+                <li>同伴者の方にも、教室内でのマナーや注意事項をお守りいただきますようお願いいたします。</li>
+              </ul>
+
+              <p style="font-weight: 700; margin-top: 10px;">9．録音・録画・撮影について</p>
+              <ul style="padding-left: 18px; margin-bottom: 8px;">
+                <li>レッスンや相談の様子を録音・録画・撮影される場合は、必ず事前に講師の許可をお取りください。</li>
+                <li>講師や他の利用者が写る写真・動画などを、許可なく公開することはお控えください。</li>
+              </ul>
+
+              <p style="font-weight: 700; margin-top: 10px;">10．営業・勧誘等について</p>
+              <ul style="padding-left: 18px; margin-bottom: 8px;">
+                <li>教室内での営業、商品販売、宗教活動、ネットワークビジネスなどの勧誘行為は固くお断りいたします。</li>
+                <li>教室の運営や他の利用者のご迷惑となる行為はご遠慮ください。</li>
+              </ul>
+
+              <p style="font-weight: 700; margin-top: 10px;">11．安全なサービス提供について</p>
+              <ul style="padding-left: 18px; margin-bottom: 8px;">
+                <li>講師への暴言、威圧的な言動、嫌がらせなどの迷惑行為はお断りいたします。</li>
+                <li>安全なサービス提供が困難と判断した場合は、レッスン・相談を中止し、今後のご予約やサービスのご利用をお断りする場合がございます。</li>
+              </ul>
+
+              <p style="font-weight: 700; margin-top: 10px;">12．個人情報について</p>
+              <ul style="padding-left: 18px; margin-bottom: 8px;">
+                <li>ご予約時にお預かりした個人情報は、予約管理およびサービス提供に必要な範囲で利用いたします。</li>
+                <li>お預かりした個人情報は適切に管理いたします。</li>
+              </ul>
+
+              <p style="font-weight: 700; margin-top: 10px;">13．正式な教室規約について</p>
+              <p style="margin-bottom: 8px;">ご入会・ご契約の際には、別途、正式な教室規約をご確認いただき、同意書へのご署名をお願いしております。</p>
+              <p style="margin-bottom: 0;">皆さまに安心してご利用いただける環境づくりに努めてまいります。ご理解とご協力をお願いいたします。</p>
+            </div>
+
+            <label style="display: flex; align-items: flex-start; gap: 10px; cursor: pointer; font-weight: 700; font-size: 0.95rem;">
+              <input type="checkbox" id="agreeTerms" required style="width: 20px; height: 20px; margin-top: 2px; flex-shrink: 0;">
+              <span>上記の注意事項・規約に同意して申し込みます <span style="color:red;">*</span></span>
+            </label>
+          </div>
+          <!-- ▲ ここまで追加 ▲ -->
+	  
+	  <div id="submitError" class="error-msg" style="margin-bottom: 15px;"></div>
 
           <div class="btn-container">
             <button type="button" class="btn btn-secondary" onclick="goToStep(3)">変更する</button>
@@ -1007,7 +1112,12 @@ if (step === 4) {
     // フォーム送信処理
     document.getElementById('bookingForm').addEventListener('submit', async function(e) {
       e.preventDefault();
-      
+      const agreeTerms = document.getElementById('agreeTerms');
+      if (!agreeTerms || !agreeTerms.checked) {
+        alert("ご予約・ご利用に関する注意事項に同意のチェックを入れてください。");
+        return;
+      }
+
       const confirmBtn = document.getElementById('confirmBtn');
       const submitError = document.getElementById('submitError');
       
