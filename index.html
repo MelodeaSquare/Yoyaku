@@ -480,7 +480,18 @@
             <label for="userAge">年齢 <span style="color:red;">*</span></label>
             <input type="number" id="userAge" min="0" max="120" placeholder="例：10" required>
           </div>
+          <!-- ▼ ここから追加：性別 ▼ -->
           <div class="form-group">
+            <label for="userGender">性別 <span style="color:red;">*</span></label>
+            <select id="userGender" required>
+              <option value="">-- 選択してください --</option>
+              <option value="男性">男性</option>
+              <option value="女性">女性</option>
+              <option value="その他">その他</option>
+            </select>
+          </div>
+          <!-- ▲ ここまで追加 ▲ -->
+	  <div class="form-group">
   	  <label for="userEmail">メールアドレス <span style="color:red;">*</span></label>
   	  <input type="email" id="userEmail" placeholder="example@email.com" required>
 	 </div>
@@ -556,7 +567,11 @@
               <td id="summaryAge">-</td>
             </tr>
             <tr>
-              <th>メールアドレス</th>
+             <tr>
+              <th>性別</th>
+              <td id="summaryGender">-</td>
+            </tr>
+ 	      <th>メールアドレス</th>
               <td id="summaryEmail">-</td>
             </tr>
             </tr>
@@ -1066,11 +1081,12 @@ if (conflict) {
 if (step === 4) {
         const name = document.getElementById('userName').value.trim();
         const furigana = document.getElementById('userFurigana').value.trim();
-        const age = document.getElementById('userAge').value.trim(); // ← ここに追加
+        const age = document.getElementById('userAge').value.trim();
+        const gender = document.getElementById('userGender').value; // ← 1. 追加
         const email = document.getElementById('userEmail').value.trim();
 
-        if (!name || !furigana || !age || !email) { // ← 必須にするなら !age を追加
-          alert("お名前、ふりがな、年齢、メールアドレスをすべて入力してください。");
+        if (!name || !furigana || !age || !gender || !email) { // ← 2. !gender を追加
+          alert("お名前、ふりがな、年齢、性別、メールアドレスをすべて入力してください。");
           return;
         }
 
@@ -1089,7 +1105,9 @@ if (step === 4) {
         document.getElementById('summaryDatetime').innerText = `${document.getElementById('bookingDate').value} ${startHHMM}〜${endHHMM}`;
         document.getElementById('summaryName').innerText = name;
 	document.getElementById('summaryAge').innerText = `${age}歳`; // ← これを追加
-        document.getElementById('summaryFurigana').innerText = furigana;
+        document.getElementById('summaryAge').innerText = `${age}歳`;
+        document.getElementById('summaryGender').innerText = gender; // ← 追加
+	document.getElementById('summaryFurigana').innerText = furigana;
         document.getElementById('summaryEmail').innerText = email;
         document.getElementById('summaryContactPref').innerText = document.getElementById('contactPref').value;
         document.getElementById('summaryNotes').innerText = document.getElementById('userNotes').value || "特になし";
@@ -1137,8 +1155,9 @@ if (step === 4) {
         endTime: endHHMM,
         datetime: `${document.getElementById('bookingDate').value} ${startHHMM}〜${endHHMM}`,
         name: document.getElementById('userName').value,
-	age: document.getElementById('userAge').value.trim(),
-        furigana: document.getElementById('userFurigana').value,
+        age: document.getElementById('userAge').value,
+        gender: document.getElementById('userGender').value, // ← 追加
+	furigana: document.getElementById('userFurigana').value,
         email: document.getElementById('userEmail').value,
         contactPref: document.getElementById('contactPref').value,
         notes: document.getElementById('userNotes').value
