@@ -963,7 +963,7 @@ function getNthDayOfWeek(date) {
 
       // 4. 営業時間設定 (分換算)
       let openMin = 10 * 60; // 月〜金: 10:00
-      let closeMin = 21 * 60; // 月〜金: 21:00
+      let closeMin = 20 * 60; // 月〜金: 20:00
 
       if (dayOfWeek === 6) {
         openMin = 9 * 60; // 土曜日: 09:00
